@@ -300,7 +300,7 @@ header.site-header{
 .page-hero--servicios{
   position:relative;border-bottom:none;overflow:hidden;
   padding:150px 0 110px;
-  background:#0a1220 url('servicios-hero-bg.jpg') center 38% / cover no-repeat;
+  background:#0a1220 url('servicios-obra-bg.jpg') center 45% / cover no-repeat;
 }
 .page-hero--servicios::before{
   content:"";position:absolute;inset:0;
@@ -314,9 +314,9 @@ header.site-header{
 .page-hero--servicios h1{color:#fff;}
 .page-hero--servicios p{color:rgba(255,255,255,0.8);}
 @media (max-width:700px){
-  .page-hero--servicios{padding:100px 0 70px;background-position:68% center;}
+  .page-hero--servicios{padding:100px 0 70px;background-position:75% center;}
   .page-hero--servicios::before{
-    background:linear-gradient(0deg, rgba(6,10,18,0.95) 0%, rgba(6,10,18,0.75) 55%, rgba(6,10,18,0.55) 100%);
+    background:linear-gradient(180deg, rgba(6,10,18,0.78) 0%, rgba(6,10,18,0.6) 60%, rgba(6,10,18,0.35) 100%);
   }
 }
 
