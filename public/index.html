@@ -26,17 +26,69 @@
 body{margin:0;background:#FFFFFF;font-family:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;color:#1F2430;font-size:17px;line-height:1.55}
 a{color:#8C6430}a:hover{color:#6E4E24}
 .btn:hover{opacity:.9}
-.card{transition:box-shadow .15s ease, transform .15s ease}
-.card:hover{box-shadow:0 6px 24px rgba(27,42,68,.12);transform:translateY(-2px)}
 .nav a:hover{color:#8C6430 !important}
 img{max-width:100%}
 @media (max-width:720px){
- .h1{font-size:32px !important} .h2{font-size:28px !important}
- .hero-wrap{padding:220px 16px 24px !important;min-height:0 !important}
- .hero-card{padding:24px !important}
  .nav{display:none !important} .hdr-phone{display:none !important}
  header .btn{padding:10px 14px !important;font-size:15px}
- .sec{padding-top:48px !important;padding-bottom:48px !important}
+}
+[id]{scroll-margin-top:84px}
+h1,h2,h3{font-family:'Lora',Georgia,serif;font-weight:500;color:#1B2A44;margin:0;text-wrap:balance}
+.wrap{max-width:1200px;margin:0 auto;padding:80px 24px;display:flex;flex-direction:column;gap:40px}
+.wrap h2{font-size:38px;line-height:1.2}
+.b{font-weight:700;text-decoration:none;padding:14px 22px;border-radius:6px;min-height:48px;display:inline-flex;align-items:center;justify-content:center}
+.b:hover{opacity:.9}
+.gold{background:#D4AE73;color:#1B2A44}.gold:hover{color:#1B2A44}
+.line{border:1px solid #8390A8;color:#fff}.line:hover{color:#fff}
+.hero{background:#1B2A44;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.hero-t{padding:64px 40px 64px max(24px,calc((100vw - 1200px)/2 + 24px));display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero h1{color:#fff;font-size:50px;line-height:1.12}
+.hero p{margin:0;color:#DCE1EA;font-size:19px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .cap{font-size:16px;color:#C3CBD9}
+.hero-f{position:relative;min-height:580px}
+.hero-f>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mini{position:absolute;left:24px;bottom:24px;width:176px;margin:0;background:#fff;padding:8px 8px 0;border-radius:6px}
+.mini img{display:block;width:100%;height:210px;object-fit:cover;object-position:50% 70%;border-radius:3px}
+.mini figcaption{padding:6px 4px 8px;font-weight:700;font-size:16px;color:#1B2A44}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px}
+.top a{font-weight:700;padding:10px 0}
+.ad{display:grid;gap:4px;border-radius:8px;overflow:hidden}
+.ad>div{position:relative}
+.ad img{display:block;width:100%;height:100%;object-fit:cover}
+.ad span{position:absolute;left:10px;top:10px;font-size:15px;font-weight:700;color:#1B2A44;background:#fff;padding:3px 10px;border-radius:4px}
+.ad div+div span{background:#D4AE73}
+.big{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:48px;align-items:center}
+.big .ad{grid-template-columns:1fr 1fr;height:480px}
+.big h3{font-size:29px;line-height:1.25}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.two .ad{grid-template-columns:1fr 2fr;height:300px}
+.two h3{font-size:24px;line-height:1.3}
+.txt{display:flex;flex-direction:column;gap:12px}
+.txt p{margin:0;color:#4A5261}
+.dato{font-weight:700;color:#1B2A44 !important}
+.serv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.serv a{text-decoration:none;display:flex;flex-direction:column;gap:8px;color:#4A5261}
+.serv img{display:block;width:100%;height:220px;object-fit:cover;border-radius:8px}
+.serv strong{display:block;font-family:'Lora',Georgia,serif;font-weight:500;font-size:23px;color:#1B2A44}
+.serv a:hover strong{color:#8C6430}
+.mas{margin:0;border-top:1px solid #D8CFBF;padding-top:24px}
+.mas a{font-weight:600}
+.menu-b{display:none;width:48px;height:48px;border:0;background:none;padding:0;color:#1B2A44;cursor:pointer;align-items:center;justify-content:center}
+.con{display:flex;flex-wrap:wrap;gap:48px 64px}
+.con ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:12px;color:#DCE1EA;font-size:18px}
+@media (max-width:900px){.serv{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr}.hero-f{order:-1;min-height:420px}.hero-t{padding:32px 24px 40px}.big{grid-template-columns:1fr;gap:20px}}
+@media (max-width:720px){
+ .wrap{padding:52px 20px;gap:30px}.wrap h2{font-size:30px}
+ .hero h1{font-size:36px}.hero p{font-size:18px}.hero-f{min-height:300px}.hero-t{padding:28px 20px 36px;gap:18px}.hero .b{width:100%}
+ .hero-f>img{object-position:75% 50%}
+ .mini{left:16px;bottom:16px;width:104px;padding:5px 5px 0}.mini img{height:112px}.mini figcaption{padding:3px 3px 5px;font-size:15px}
+ .big .ad{height:260px}.big h3{font-size:24px}.two{grid-template-columns:1fr;gap:32px}.two .ad{height:210px}
+ .serv{grid-template-columns:1fr;gap:18px}.serv a{flex-direction:row;align-items:center;gap:16px}.serv img{flex:none;width:104px;height:104px}
+ .menu-b{display:flex}.nav.abierto{display:flex !important;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0 !important;background:#fff;border-bottom:1px solid #E8E2D6;padding:8px 20px 16px;font-size:20px !important}
+ .nav.abierto a{padding:11px 0}
+ header .logo{height:44px !important}.solo-pc{display:none}.min{display:inline-block}.min::first-letter{text-transform:uppercase}.hero .cap{padding-right:64px}
+ .con form{padding:22px 18px !important;flex-basis:100% !important}
 }
 </style>
 <script type="application/ld+json">{
@@ -76,8 +128,8 @@ img{max-width:100%}
 <body>
 <header style="background: #FFFFFF; border-bottom: 1px solid #E8E2D6; position: sticky; top: 0; z-index: 20;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 10px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px;">
-<a href="/" aria-label="Grupo Dulas, inicio" style="display: flex; align-items: center;"><img src="/assets/logo.png" alt="Grupo Dulas" style="height: 54px; width: auto; display: block;"></a>
-<nav class="nav" aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 16px; font-weight: 600;">
+<a href="/" aria-label="Grupo Dulas, inicio" style="display: flex; align-items: center;"><img class="logo" src="/assets/logo.png" alt="Grupo Dulas" style="height: 54px; width: auto; display: block;"></a>
+<nav class="nav" id="menu" aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 16px; font-weight: 600;">
 <a href="/" style="color: #1B2A44; text-decoration: none;">Inicio</a>
 <a href="/#servicios" style="color: #1B2A44; text-decoration: none;">Servicios</a>
 <a href="/proyectos/" style="color: #1B2A44; text-decoration: none;">Proyectos</a>
@@ -86,171 +138,66 @@ img{max-width:100%}
 </nav>
 <div style="display: flex; align-items: center; gap: 14px;">
 <a href="tel:+34622587788" class="hdr-phone" style="color: #1B2A44; text-decoration: none; font-weight: 700; white-space: nowrap;">622 587 788</a>
-<a href="/contacto/" class="btn" style="background: #1B2A44; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 6px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;">Pedir presupuesto</a>
+<a href="/contacto/" class="btn" style="background: #1B2A44; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 6px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;"><span class="solo-pc">Pedir&nbsp;</span><span class="min">presupuesto</span></a>
+<button type="button" class="menu-b" aria-label="Menú" aria-expanded="false" aria-controls="menu"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h18M4 13h18M4 19h18"/></svg></button>
 </div>
 </div>
 </header>
 
 <main>
-<section style="position: relative; overflow: hidden; background: #1B2A44;">
-<img src="/assets/home-buganvilla.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; display: block;">
-<div class="hero-wrap" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 72px 24px; min-height: 560px; display: flex; justify-content: flex-end; align-items: center;">
-<div class="hero-card" style="flex: 0 1 520px; min-width: 0; background: rgba(255, 255, 255, 0.94); border-radius: 12px; padding: 40px; display: flex; flex-direction: column; gap: 18px;">
-<p style="margin: 0; font-size: 13px; letter-spacing: 3px; font-weight: 700; color: #8C6430;">GRUPO DULAS · MALLORCA</p>
-<h1 class="h1" style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 40px; line-height: 1.15; color: #1B2A44;">Todo lo que tu casa necesita, con una sola llamada.</h1>
-<p style="margin: 0; font-size: 17px; color: #555B66;">Reformas, alarmas, mantenimiento, ahorro en luz y gas y compraventa de inmuebles. Un solo equipo, desde 2008.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px;"><a href="/contacto/" class="btn" style="background: #1B2A44; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 6px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;">Pedir presupuesto</a><a href="https://wa.me/34622587788?text=Hola%2C%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n" class="btn" style="border: 1px solid #1B2A44; color: #1B2A44; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 6px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;">WhatsApp</a></div>
+<section class="hero">
+<div class="hero-t">
+<h1>Reformamos y pintamos tu casa en Mallorca</h1>
+<p>Reformas, pintura, electricidad, fontanería y seguridad. Un solo equipo y un único responsable, desde 2008.</p>
+<div class="cta"><a class="b gold" href="#contacto">Pedir presupuesto</a><a class="b line" href="https://wa.me/34622587788?text=Hola%2C%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n">Escribir por WhatsApp</a></div>
+<p class="cap">En la foto: vivienda en Cala d’Or, reforma integral en 28 días.</p>
 </div>
-</div>
-</section>
-
-<section id="servicios" style="background: #FFFFFF;">
-<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 40px;">
-<div style="display: flex; flex-direction: column; gap: 12px; text-align: center; align-items: center;">
-<p style="margin: 0; font-size: 13px; letter-spacing: 3px; font-weight: 700; color: #8C6430;">NUESTROS SERVICIOS</p>
-<h2 class="h2" style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 38px; line-height: 1.15; color: #1B2A44;">Todo lo que tu inmueble necesita, en un solo equipo.</h2>
-<p style="margin: 0; color: #555B66; max-width: 640px;">Entra en cada servicio para ver qué hacemos y los trabajos reales que hemos realizado.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;">
-<a href="/servicios/facility/" class="card" style="text-decoration: none; color: inherit; border: 1px solid #E3DCCF; border-radius: 12px; overflow: hidden; background: #FFFFFF; display: flex; flex-direction: column;">
-<img src="/assets/facility/tejado-antes.jpg" alt="Casa con porche y tejado en obra de Facility" loading="lazy" style="width: 100%; height: 190px; object-fit: cover; object-position: center 48%; display: block;">
-<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto;">
-<h3 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 21px; color: #1B2A44;">Facility / Reformas</h3>
-<p style="margin: 0; color: #555B66; font-size: 16px;">Recibimos el inmueble como esté y lo dejamos listo para vender o alquilar.</p>
-<span style="margin-top: auto; padding-top: 8px; font-weight: 700; color: #8C6430;">Ver servicio y trabajos →</span>
-</div>
-</a>
-<a href="/servicios/pintura/" class="card" style="text-decoration: none; color: inherit; border: 1px solid #E3DCCF; border-radius: 12px; overflow: hidden; background: #FFFFFF; display: flex; flex-direction: column;">
-<img src="/assets/pintura/fachada-villa-despues.jpg" alt="" loading="lazy" style="width: 100%; height: 190px; object-fit: cover; display: block;">
-<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto;">
-<h3 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 21px; color: #1B2A44;">Pintura</h3>
-<p style="margin: 0; color: #555B66; font-size: 16px;">Fachadas, interiores, puertas, suelos y trabajos verticales.</p>
-<span style="margin-top: auto; padding-top: 8px; font-weight: 700; color: #8C6430;">Ver servicio y trabajos →</span>
-</div>
-</a>
-<a href="/servicios/fontaneria-electricidad/" class="card" style="text-decoration: none; color: inherit; border: 1px solid #E3DCCF; border-radius: 12px; overflow: hidden; background: #FFFFFF; display: flex; flex-direction: column;">
-<img src="/assets/electricidad/bombillas-portada.jpg" alt="Bombillas encendidas, servicio de electricidad" loading="lazy" style="width: 100%; height: 190px; object-fit: cover; object-position: center 45%; display: block;">
-<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto;">
-<h3 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 21px; color: #1B2A44;">Fontanería, Electricidad y Climatización</h3>
-<p style="margin: 0; color: #555B66; font-size: 16px;">Instaladores autorizados. Instalación, reparación y mantenimiento.</p>
-<span style="margin-top: auto; padding-top: 8px; font-weight: 700; color: #8C6430;">Ver servicio y trabajos →</span>
-</div>
-</a>
-<a href="/servicios/seguridad/" class="card" style="text-decoration: none; color: inherit; border: 1px solid #E3DCCF; border-radius: 12px; overflow: hidden; background: #FFFFFF; display: flex; flex-direction: column;">
-<img src="/assets/seguridad/puerta-acorazada-portada.jpg" alt="Puerta antiocupación instalada por Grupo Dulas" loading="lazy" style="width: 100%; height: 190px; object-fit: cover; object-position: center 50%; display: block;">
-<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto;">
-<h3 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 21px; color: #1B2A44;">Seguridad</h3>
-<p style="margin: 0; color: #555B66; font-size: 16px;">Puertas blindadas, cerramientos y protección de viviendas vacías.</p>
-<span style="margin-top: auto; padding-top: 8px; font-weight: 700; color: #8C6430;">Ver servicio y trabajos →</span>
-</div>
-</a>
-<a href="/servicios/suministros/" class="card" style="text-decoration: none; color: inherit; border: 1px solid #E3DCCF; border-radius: 12px; overflow: hidden; background: #FFFFFF; display: flex; flex-direction: column;">
-<img src="/assets/suministros/suministros-familia.jpg" alt="" loading="lazy" style="width: 100%; height: 190px; object-fit: cover; display: block;">
-<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto;">
-<h3 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 21px; color: #1B2A44;">Suministros</h3>
-<p style="margin: 0; color: #555B66; font-size: 16px;">Altas, cambios de titular y revisión gratuita de tu factura de luz y gas.</p>
-<span style="margin-top: auto; padding-top: 8px; font-weight: 700; color: #8C6430;">Ver servicio y trabajos →</span>
-</div>
-</a>
-<a href="/servicios/comunidades/" class="card" style="text-decoration: none; color: inherit; border: 1px solid #E3DCCF; border-radius: 12px; overflow: hidden; background: #FFFFFF; display: flex; flex-direction: column;">
-<img src="/assets/electricidad/edificio-viviendas.jpg" alt="" loading="lazy" style="width: 100%; height: 190px; object-fit: cover; display: block;">
-<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto;">
-<h3 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 21px; color: #1B2A44;">Gestión Integral de Comunidades</h3>
-<p style="margin: 0; color: #555B66; font-size: 16px;">Mantenimiento, averías y proveedores con un único interlocutor.</p>
-<span style="margin-top: auto; padding-top: 8px; font-weight: 700; color: #8C6430;">Ver servicio y trabajos →</span>
-</div>
-</a>
-<a href="https://dulasproperties.com" class="card" target="_blank" rel="noopener" style="text-decoration: none; color: inherit; border: 1px solid #E3DCCF; border-radius: 12px; overflow: hidden; background: #FFFFFF; display: flex; flex-direction: column;">
-<img src="/assets/inmobiliaria/inmobiliaria-dulas-properties.jpg" alt="Dulas Properties, inmobiliaria de Grupo Dulas" loading="lazy" style="width: 100%; height: 190px; object-fit: contain; background: #1B2A44; display: block;">
-<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto;">
-<h3 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 21px; color: #1B2A44;">Inmobiliaria</h3>
-<p style="margin: 0; color: #555B66; font-size: 16px;">Compra y venta de viviendas en Mallorca y toda España con Dulas Properties.</p>
-<span style="margin-top: auto; padding-top: 8px; font-weight: 700; color: #8C6430;">Ver inmuebles →</span>
-</div>
-</a>
-<a href="https://dulasproperties.com/financiacion" class="card" target="_blank" rel="noopener" style="text-decoration: none; color: inherit; border: 1px solid #E3DCCF; border-radius: 12px; overflow: hidden; background: #FFFFFF; display: flex; flex-direction: column;">
-<img src="/assets/financiacion-reunion.jpg" alt="Asesor de Grupo Dulas con una pareja estudiando la financiación" loading="lazy" style="width: 100%; height: 190px; object-fit: cover; display: block;">
-<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto;">
-<h3 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 21px; color: #1B2A44;">Financiamos tu reforma</h3>
-<p style="margin: 0; color: #555B66; font-size: 16px;">Reforma sin adelantar todo el dinero: nuestro bróker hipotecario compara ofertas de distintos bancos.</p>
-<span style="margin-top: auto; padding-top: 8px; font-weight: 700; color: #8C6430;">Ver financiación →</span>
-</div>
-</a>
-</div>
+<div class="hero-f">
+<img src="/assets/facility/cocina-despues.jpg" alt="Cocina reformada por Grupo Dulas en Cala d’Or, con muebles blancos, encimera de madera y suelo nuevo" fetchpriority="high">
+<figure class="mini"><img src="/assets/facility/cocina-antes.jpg" alt="La misma cocina antes de la reforma"><figcaption>Así estaba antes</figcaption></figure>
 </div>
 </section>
 
-<section aria-label="Nuestro compromiso" style="background: #F4EFE7; border-top: 1px solid #E8E2D6; border-bottom: 1px solid #E8E2D6;">
-<div style="max-width: 1200px; margin: 0 auto; padding: 22px 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 36px; font-weight: 600; color: #1B2A44; text-align: center;">
-<span>Presupuesto sin compromiso</span><span aria-hidden="true" style="color: #8C6430;">·</span><span>Un único responsable de principio a fin</span><span aria-hidden="true" style="color: #8C6430;">·</span><span>Más de 18 años en Mallorca</span>
-</div>
-</section>
-
-<section aria-label="Por qué Grupo Dulas" style="background: #1B2A44; color: #FFFFFF;">
-<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 48px;">
-<div style="display: flex; flex-direction: column; gap: 12px; text-align: center; align-items: center;"><p style="margin: 0; font-size: 13px; letter-spacing: 3px; font-weight: 700; color: #D4AE73;">POR QUÉ GRUPO DULAS</p><h2 class="h2" style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 38px; line-height: 1.15; color: #FFFFFF;">Un solo contacto para todo tu inmueble.</h2></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; text-align: center;"><div style="display: flex; flex-direction: column; gap: 4px;"><span style="font-family: 'Lora', Georgia, serif; font-size: 44px; color: #D4AE73;">+18</span><span style="font-size: 14px; letter-spacing: 1px; color: #DCE1EA;">AÑOS EN MALLORCA</span></div>
-<div style="display: flex; flex-direction: column; gap: 4px;"><span style="font-family: 'Lora', Georgia, serif; font-size: 44px; color: #D4AE73;">8</span><span style="font-size: 14px; letter-spacing: 1px; color: #DCE1EA;">ÁREAS DE SERVICIO</span></div>
-<div style="display: flex; flex-direction: column; gap: 4px;"><span style="font-family: 'Lora', Georgia, serif; font-size: 44px; color: #D4AE73;">1</span><span style="font-size: 14px; letter-spacing: 1px; color: #DCE1EA;">ÚNICO INTERLOCUTOR</span></div></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px;"><div style="display: flex; flex-direction: column; gap: 8px; padding-top: 20px; border-top: 1px solid #3C4F74;"><h3 style="margin: 0; font-size: 18px; font-weight: 700;">Desde 2008 en Mallorca</h3><p style="margin: 0; color: #C3CBD9;">Conocemos cada barrio de Palma y sus edificios.</p></div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 20px; border-top: 1px solid #3C4F74;"><h3 style="margin: 0; font-size: 18px; font-weight: 700;">Todo con el mismo equipo</h3><p style="margin: 0; color: #C3CBD9;">Pintores, fontaneros, electricistas y seguridad coordinados por una sola persona.</p></div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 20px; border-top: 1px solid #3C4F74;"><h3 style="margin: 0; font-size: 18px; font-weight: 700;">Presupuesto antes de empezar</h3><p style="margin: 0; color: #C3CBD9;">Sabes lo que vas a pagar antes de que empecemos.</p></div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 20px; border-top: 1px solid #3C4F74;"><h3 style="margin: 0; font-size: 18px; font-weight: 700;">Fotos reales de cada trabajo</h3><p style="margin: 0; color: #C3CBD9;">Te enseñamos el antes y el después.</p></div></div>
-</div>
-</section>
-
-<section aria-label="Así trabajamos" style="background: #FFFFFF;">
-<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 40px;">
-<div style="display: flex; flex-direction: column; gap: 12px; text-align: center; align-items: center;"><p style="margin: 0; font-size: 13px; letter-spacing: 3px; font-weight: 700; color: #8C6430;">ASÍ TRABAJAMOS</p><h2 class="h2" style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 38px; line-height: 1.15; color: #1B2A44;">Cuatro pasos, un solo responsable.</h2></div>
-<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px;"><li style="display: flex; flex-direction: column; gap: 8px;"><span style="font-family: 'Lora', Georgia, serif; font-size: 32px; color: #8C6430;">01</span><h3 style="margin: 0; font-size: 18px; font-weight: 700; color: #1B2A44;">Nos cuentas qué necesitas</h3><p style="margin: 0; color: #555B66;">Por teléfono, WhatsApp o formulario.</p></li>
-<li style="display: flex; flex-direction: column; gap: 8px;"><span style="font-family: 'Lora', Georgia, serif; font-size: 32px; color: #8C6430;">02</span><h3 style="margin: 0; font-size: 18px; font-weight: 700; color: #1B2A44;">Visitamos y presupuestamos</h3><p style="margin: 0; color: #555B66;">Te damos el presupuesto antes de empezar.</p></li>
-<li style="display: flex; flex-direction: column; gap: 8px;"><span style="font-family: 'Lora', Georgia, serif; font-size: 32px; color: #8C6430;">03</span><h3 style="margin: 0; font-size: 18px; font-weight: 700; color: #1B2A44;">Ejecutamos</h3><p style="margin: 0; color: #555B66;">Con nuestro equipo, coordinado por un único responsable.</p></li>
-<li style="display: flex; flex-direction: column; gap: 8px;"><span style="font-family: 'Lora', Georgia, serif; font-size: 32px; color: #8C6430;">04</span><h3 style="margin: 0; font-size: 18px; font-weight: 700; color: #1B2A44;">Entregamos y seguimos</h3><p style="margin: 0; color: #555B66;">Hasta que todo está en orden.</p></li></ol>
-</div>
-</section>
-
-<section id="proyectos" style="background: #F4EFE7;">
-<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 40px;">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px;">
-<div style="display: flex; flex-direction: column; gap: 12px;"><p style="margin: 0; font-size: 13px; letter-spacing: 3px; font-weight: 700; color: #8C6430;">TRABAJOS REALES</p><h2 class="h2" style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 38px; line-height: 1.15; color: #1B2A44;">Antes y después de nuestros últimos trabajos.</h2></div>
-<a href="/proyectos/" style="font-weight: 700;">Ver todos los proyectos →</a>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;">
-<article style="background: #FFFFFF; border-radius: 12px; overflow: hidden; border: 1px solid #E3DCCF;">
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; background: #E3DCCF;"><div style="position: relative;"><img src="/assets/facility/cocina-integral-antes.jpg" alt="Reforma integral de cocina · antes" loading="lazy" style="width: 100%; height: 240px; object-fit: cover; display: block;"><span style="position: absolute; left: 10px; top: 10px; background: #1B2A44; color: #FFFFFF; font-size: 12px; font-weight: 700; letter-spacing: 1px; padding: 4px 10px; border-radius: 4px;">ANTES</span></div><div style="position: relative;"><img src="/assets/facility/cocina-integral-despues.jpg" alt="Reforma integral de cocina · después" loading="lazy" style="width: 100%; height: 240px; object-fit: cover; display: block;"><span style="position: absolute; left: 10px; top: 10px; background: #C9A063; color: #1B2A44; font-size: 12px; font-weight: 700; letter-spacing: 1px; padding: 4px 10px; border-radius: 4px;">DESPUÉS</span></div></div>
-<div style="padding: 18px 20px;"><h3 style="margin: 0; font-size: 18px; font-weight: 700; color: #1B2A44;">Reforma integral de cocina</h3></div>
+<section id="proyectos">
+<div class="wrap">
+<div class="top"><h2>Mira cómo quedan nuestros trabajos</h2><a href="/proyectos/">Ver todos los trabajos</a></div>
+<article class="big">
+<div class="ad"><div><img src="/assets/pintura/fachada-villa-antes.jpg" alt="Pared exterior con el revoco dañado" loading="lazy"><span>Antes</span></div><div><img src="/assets/pintura/fachada-villa-despues.jpg" alt="Fachada blanca recién rehabilitada y pintada en Bahía Azul" loading="lazy"><span>Después</span></div></div>
+<div class="txt"><h3>Fachada de vivienda unifamiliar</h3><p>Rehabilitamos la fachada, reparamos el revoco y pintamos todo el exterior de la casa.</p><p class="dato">Bahía Azul (Llucmajor), 15 días</p><a href="/servicios/pintura/" style="font-weight:700;padding:10px 0">Ver más trabajos de pintura</a></div>
 </article>
-<article style="background: #FFFFFF; border-radius: 12px; overflow: hidden; border: 1px solid #E3DCCF;">
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; background: #E3DCCF;"><div style="position: relative;"><img src="/assets/pintura/fachada-villa-antes.jpg" alt="Pintura de fachada de vivienda · antes" loading="lazy" style="width: 100%; height: 240px; object-fit: cover; display: block;"><span style="position: absolute; left: 10px; top: 10px; background: #1B2A44; color: #FFFFFF; font-size: 12px; font-weight: 700; letter-spacing: 1px; padding: 4px 10px; border-radius: 4px;">ANTES</span></div><div style="position: relative;"><img src="/assets/pintura/fachada-villa-despues.jpg" alt="Pintura de fachada de vivienda · después" loading="lazy" style="width: 100%; height: 240px; object-fit: cover; display: block;"><span style="position: absolute; left: 10px; top: 10px; background: #C9A063; color: #1B2A44; font-size: 12px; font-weight: 700; letter-spacing: 1px; padding: 4px 10px; border-radius: 4px;">DESPUÉS</span></div></div>
-<div style="padding: 18px 20px;"><h3 style="margin: 0; font-size: 18px; font-weight: 700; color: #1B2A44;">Pintura de fachada de vivienda</h3></div>
+<div class="two">
+<article class="txt">
+<div class="ad"><div><img src="/assets/facility/habitacion-terraza-antes.jpg" alt="Habitación antes, con suelo de barro y puerta vieja" loading="lazy"><span>Antes</span></div><div><img src="/assets/facility/habitacion-terraza-despues.jpg" alt="Habitación reformada, con suelo claro y ventanas nuevas a la terraza" loading="lazy"><span>Después</span></div></div>
+<h3>Reforma integral de vivienda</h3><p>La misma casa de la cocina de arriba: cocina y baño nuevos, electricidad, fontanería, ventanas, puertas, suelos y barandilla de la terraza.</p><p class="dato">Cala d’Or (Santanyí), 28 días</p>
 </article>
-<article style="background: #FFFFFF; border-radius: 12px; overflow: hidden; border: 1px solid #E3DCCF;">
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; background: #E3DCCF;"><div style="position: relative;"><img src="/assets/facility/habitacion-terraza-antes.jpg" alt="Habitación con terraza, lista para alquilar · antes" loading="lazy" style="width: 100%; height: 240px; object-fit: cover; display: block;"><span style="position: absolute; left: 10px; top: 10px; background: #1B2A44; color: #FFFFFF; font-size: 12px; font-weight: 700; letter-spacing: 1px; padding: 4px 10px; border-radius: 4px;">ANTES</span></div><div style="position: relative;"><img src="/assets/facility/habitacion-terraza-despues.jpg" alt="Habitación con terraza, lista para alquilar · después" loading="lazy" style="width: 100%; height: 240px; object-fit: cover; display: block;"><span style="position: absolute; left: 10px; top: 10px; background: #C9A063; color: #1B2A44; font-size: 12px; font-weight: 700; letter-spacing: 1px; padding: 4px 10px; border-radius: 4px;">DESPUÉS</span></div></div>
-<div style="padding: 18px 20px;"><h3 style="margin: 0; font-size: 18px; font-weight: 700; color: #1B2A44;">Habitación con terraza, lista para alquilar</h3></div>
+<article class="txt">
+<div class="ad"><div><img src="/assets/facility/cocina-integral-antes.jpg" alt="Cocina antes, con paredes manchadas y muebles viejos" loading="lazy"><span>Antes</span></div><div><img src="/assets/facility/cocina-integral-despues.jpg" alt="Cocina reformada, con encimera clara, horno y campana" loading="lazy" style="object-position:80% 50%"><span>Después</span></div></div>
+<h3>Reforma integral de cocina</h3><p>Muebles, encimera y electrodomésticos nuevos.</p><p class="dato">Cala d’Or (Santanyí), unos 20 días</p>
 </article>
 </div>
 </div>
 </section>
 
-<section id="profesionales" style="background: #FFFFFF;">
-<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px;">
-<div style="background: #1B2A44; color: #FFFFFF; border-radius: 16px; padding: 40px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between;">
-<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
-<p style="margin: 0; font-size: 13px; letter-spacing: 3px; font-weight: 700; color: #D4AE73;">PARA PROFESIONALES</p>
-<h2 class="h2" style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 34px; line-height: 1.15; color: #FFFFFF;">¿Administras fincas o gestionas una cartera de inmuebles?</h2>
-<p style="margin: 0; color: #DCE1EA;">Trabajamos con administradores de fincas, fondos de inversión y grandes tenedores. Un solo proveedor para todas las incidencias de tus inmuebles.</p>
+<section id="servicios" style="background:#F4EFE7">
+<div class="wrap">
+<h2>¿Qué necesita tu casa?</h2>
+<div class="serv">
+<a href="/servicios/facility/"><img src="/assets/facility/armario-despues.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span><strong>Reformas</strong>Cocinas, baños y viviendas completas.</span></a>
+<a href="/servicios/pintura/"><img src="/assets/pintura/fachada-villa-despues.jpg" alt="" loading="lazy" style="object-position:50% 25%"><span><strong>Pintura</strong>Fachadas, interiores y trabajos verticales.</span></a>
+<a href="/servicios/fontaneria-electricidad/"><img src="/assets/facility/cuadro-electrico-despues.jpg" alt="" loading="lazy" style="object-position:50% 78%"><span><strong>Instalaciones</strong>Electricidad, fontanería y climatización.</span></a>
+<a href="/servicios/seguridad/"><img src="/assets/seguridad/puerta-acorazada-portada.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span><strong>Seguridad</strong>Puertas blindadas y cerramientos.</span></a>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px;"><a href="/contacto/" class="btn" style="background: #C9A063; color: #1B2A44; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 6px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;">Solicitar reunión</a><a href="/servicios/comunidades/" class="btn" style="border: 1px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 6px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;">Gestión de comunidades</a></div>
-</div>
+<p class="mas">También te ayudamos con <a href="/servicios/suministros/">suministros de luz y gas</a>, <a href="/servicios/comunidades/">gestión de comunidades</a>, <a href="https://dulasproperties.com/financiacion" target="_blank" rel="noopener">financiación de tu reforma</a> y <a href="https://dulasproperties.com" target="_blank" rel="noopener">compra y venta de inmuebles</a>.</p>
 </div>
 </section>
 
-<section id="contacto" style="background: #F4EFE7;">
-<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 48px;">
-<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
-<p style="margin: 0; font-size: 13px; letter-spacing: 3px; font-weight: 700; color: #8C6430;">PRESUPUESTO SIN COMPROMISO</p>
-<h2 class="h2" style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 38px; line-height: 1.15; color: #1B2A44;">¿Tienes uno o cien inmuebles? Cuéntanos qué necesitan.</h2>
-<p style="margin: 0; color: #555B66;">Rellena el formulario o, si lo prefieres, llámanos al <a href="tel:+34622587788">622 587 788</a> o escríbenos por <a href="https://wa.me/34622587788?text=Hola%2C%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n">WhatsApp</a>.</p>
+<section id="contacto" style="background:#1B2A44;color:#fff">
+<div class="wrap con" style="flex-direction:row">
+<div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:26px">
+<h2 style="color:#fff">Cuéntanos qué necesitas</h2>
+<ol><li>Nos escribes o nos llamas.</li><li>Vamos a verlo y te damos el presupuesto, sin compromiso.</li><li>Hacemos el trabajo, con un único responsable.</li><li>Te lo entregamos y seguimos pendientes.</li></ol>
+<div><a href="tel:+34622587788" style="display:block;color:#fff;font-family:'Lora',Georgia,serif;font-size:32px;text-decoration:none;padding:6px 0">622 587 788</a><a href="mailto:info@grupodulas.com" style="display:inline-block;color:#fff;padding:10px 0">info@grupodulas.com</a></div>
+<p style="margin:0;color:#DCE1EA">¿Administras fincas o gestionas varios inmuebles? Trabajamos con administradores, fondos de inversión y grandes tenedores. <a href="/servicios/comunidades/" style="color:#E3C088">Mira cómo</a>.</p>
 </div>
 <form action="https://formspree.io/f/xppaybaw" method="POST" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px; background: #FFFFFF; border-radius: 12px; padding: 32px;">
 <input type="hidden" name="_subject" value="Nueva solicitud desde la portada de grupodulas.com">
@@ -262,7 +209,7 @@ img{max-width:100%}
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; color: #1B2A44;">¿Qué necesitas?<select name="servicio" required style="min-height: 44px; border: 1px solid #CFC6B5; border-radius: 6px; padding: 0 12px; font: inherit; background: #FFFFFF; width: 100%;"><option value="">Elige un servicio</option><option>Facility / Reformas</option><option>Pintura</option><option>Fontanería Electricidad y Climatización</option><option>Seguridad</option><option>Suministros</option><option>Gestión Integral de Comunidades</option><option>Inmobiliaria</option><option>Otro</option></select></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; color: #1B2A44;">Mensaje<textarea name="mensaje" required rows="4" placeholder="Cuéntanos qué necesita tu inmueble y en qué municipio está" style="min-height: 44px; border: 1px solid #CFC6B5; border-radius: 6px; padding: 0 12px; font: inherit; background: #FFFFFF; width: 100%; padding: 10px 12px; min-height: 110px;"></textarea></label>
 <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; color: #555B66;"><input type="checkbox" name="acepta_privacidad" value="si" required style="width: 20px; height: 20px; margin-top: 2px;"><span>He leído y acepto la <a href="/politica-privacidad/">política de privacidad</a>.</span></label>
-<button type="submit" style="background: #1B2A44; color: #FFFFFF; border: 0; border-radius: 6px; min-height: 48px; font: inherit; font-weight: 700; cursor: pointer;">Quiero mi presupuesto</button>
+<button type="submit" style="background: #D4AE73; color: #1B2A44; border: 0; border-radius: 6px; min-height: 48px; font: inherit; font-weight: 700; cursor: pointer;">Pedir presupuesto</button>
 </form>
 </div>
 </section>
@@ -277,6 +224,13 @@ img{max-width:100%}
 </div>
 </footer>
 <a href="https://wa.me/34622587788?text=Hola%2C%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n" aria-label="Escríbenos por WhatsApp" style="position: fixed; right: 20px; bottom: 20px; width: 56px; height: 56px; border-radius: 28px; background: #25D366; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(0,0,0,.2); z-index: 30;"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg></a>
+<script>
+(function(){var b=document.querySelector('.menu-b'),m=document.getElementById('menu');
+function set(o){m.classList.toggle('abierto',o);b.setAttribute('aria-expanded',o)}
+b.addEventListener('click',function(){set(!m.classList.contains('abierto'))});
+m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
+</script>
 <script src="/assets/consent.js" defer></script>
 </body>
 </html>
