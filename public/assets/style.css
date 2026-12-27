@@ -622,3 +622,33 @@ footer.site-footer{background:var(--ink);color:#cfd3d6;padding:52px 0 28px;font-
 @media (max-width:520px){
   .service-grid{grid-template-columns:1fr;}
 }
+
+/* ---------- Mismo estilo que la portada ---------- */
+:root{--ink:#1F2430;--ink-soft:#4A5261;--paper:#FFFFFF;--paper-alt:#F4EFE7;--line:#E3DCCF;--brand:#1B2A44;--brand-dark:#141F33;--accent:#8C6430;
+  --sans:'Source Sans 3',system-ui,sans-serif;--serif:'Lora',Georgia,serif;}
+body{font-family:var(--sans);font-size:17px;line-height:1.55;}
+h1,h2,h3{font-family:var(--serif);font-weight:500 !important;color:var(--brand);text-wrap:balance;}
+.page-hero{border:0;}.page-hero:not(.page-hero--servicios){background:var(--brand);}
+.page-hero h1{color:#fff;font-size:44px;}
+.page-hero p{color:#DCE1EA;font-size:19px;}
+.page-hero .eyebrow{display:none;}
+.breadcrumb,.breadcrumb a{color:#D4AE73;font-size:15px;}
+.cta-final h2,.stats h2{color:#fff;}
+.cta-btn,.btn-outline{font-size:16px;font-weight:700;padding:13px 22px;border-radius:6px;letter-spacing:0;}
+.cta-final .cta-btn,.contact-form .cta-btn{background:#D4AE73;color:#1B2A44 !important;}
+.cta-final .cta-btn:hover,.contact-form .cta-btn:hover{background:#C9A063;}
+.ba-pair p,.service-card p,.tab-panel-content p,.tab-panel-content li,.step p,.steps.v2 .step p,.photo-card p,.who-card p{font-size:16px;}
+.ba-pair h4{font-size:18px;color:var(--brand);}.ba-pair h4::after{display:none;}
+.ba-pair{background:#fff;}
+.ba-slider{height:280px;}
+.wrap-narrow{max-width:1160px;}
+.block p,.block li{max-width:760px;}
+.ba-pair p{max-width:none;}
+.contact-info h3,.other-services h3{font-family:var(--sans);font-weight:700 !important;font-size:16px;letter-spacing:0;text-transform:none;color:var(--brand);}
+.contact-info p{font-size:17px;}
+.form-row label{font-size:16px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--brand);}
+.form-row input,.form-row select,.form-row textarea{font-size:17px;border-color:#CFC6B5;min-height:48px;}
+.form-note,.chip,.service-link{font-size:15px;}.form-note{color:var(--ink-soft);}
+.tab-btn{font-size:16px;}
+@media (max-width:900px){.page-hero h1{font-size:34px;}}
+@media (max-width:600px){.wrap,.wrap-narrow{padding:0 20px;}.page-hero{padding:44px 0 36px;}section{padding:52px 0;}}

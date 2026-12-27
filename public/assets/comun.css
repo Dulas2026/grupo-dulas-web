@@ -1,0 +1,30 @@
+/* Grupo Dulas: menú, franja de la inmobiliaria y pie, iguales en todas las páginas */
+header .nav{align-items:center;padding:0}
+header .btn:hover{opacity:.9}
+.nav-inmo{background:#D4AE73;padding:8px 16px;border-radius:6px}
+.nav a:hover{color:#8C6430 !important}.nav .nav-inmo:hover{color:#1B2A44 !important;opacity:.9}
+.menu-b{display:none;width:48px;height:48px;border:0;background:none;padding:0;color:#1B2A44;cursor:pointer;align-items:center;justify-content:center}
+.b{font-weight:700;text-decoration:none;padding:14px 22px;border-radius:6px;min-height:48px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center}
+.b:hover{opacity:.9}
+.navy,.navy:hover{background:#1B2A44;color:#fff}
+.borde,.borde:hover{border:1px solid #1B2A44;color:#1B2A44}
+.franja{background:#D4AE73;color:#1B2A44;padding:0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);font-family:'Source Sans 3',system-ui,sans-serif}
+.franja>a{background:#1C2C46;display:flex;align-items:center;justify-content:center;padding:18px}
+.franja>a img{display:block;width:240px;height:auto}
+.franja>div{padding:34px 24px 34px 40px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.franja h2{margin:0;font-family:'Lora',Georgia,serif;font-weight:500;font-size:32px;line-height:1.2;color:#1B2A44;text-wrap:balance}
+.franja p{margin:0;font-size:18px}
+@media (max-width:1000px){
+ header .nav{display:none !important}
+ .menu-b{display:flex}
+ header .nav.abierto{display:flex !important;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0 !important;background:#fff;border-bottom:1px solid #E8E2D6;padding:8px 20px 16px;font-size:20px !important}
+ header .nav.abierto a{padding:11px 0}
+ header .nav.abierto .nav-inmo{padding:11px 14px;margin:4px 0}
+}
+@media (max-width:720px){
+ .hdr-phone,.solo-pc{display:none !important}
+ .min{display:inline-block}.min::first-letter{text-transform:uppercase}
+ header .btn{padding:10px 14px !important;font-size:15px}
+ header .logo{height:44px !important}
+ .franja{grid-template-columns:1fr}.franja>a img{width:200px}.franja>div{padding:28px 20px 32px}.franja h2{font-size:28px}.franja .b{width:100%}
+}

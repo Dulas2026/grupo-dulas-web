@@ -58,29 +58,30 @@
 }
 </script>
 <meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/comun.css">
 </head>
 <body class="">
 
-<header class="site-header">
-  <div class="wrap nav">
-    <a class="logo" href="/"><img src="/assets/logo.png" alt="Grupo Dulas" class="logo-header-img"></a>
-    <nav>
-      <ul class="nav-links sans">
-        <li><a class="nav-link" href="/">Inicio</a></li>
-      <li class="has-dropdown">
-        <a class="nav-link" href="/servicios/">Servicios</a>
-        <div class="dropdown">
-          <a href="/servicios/facility/">Facility / Reformas</a><a href="/servicios/pintura/">Pintura</a><a href="/servicios/fontaneria-electricidad/">Fontanería, Electricidad y Climatización</a><a href="https://www.dulasproperties.com" target="_blank" rel="noopener">Inmobiliaria</a><a href="https://dulasproperties.com/financiacion" target="_blank" rel="noopener">Financiamos tu reforma</a><a href="/servicios/seguridad/">Seguridad</a><a href="/servicios/suministros/">Suministros</a><a href="/servicios/comunidades/">Gestión Integral de Comunidades</a>
-        </div>
-      </li><li><a class="nav-link" href="/proyectos/">Proyectos</a></li><li><a class="nav-link" href="/contacto/">Contacto</a></li>
-      </ul>
-    </nav>
-    <div class="sans" style="display:flex;align-items:center;gap:14px;">
-      <a href="tel:+34622587788" class="header-phone">&#9742; 622 587 788</a>
-      <a href="/contacto/" class="cta-btn">Hablemos</a>
-      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
-    </div>
-  </div>
+<header style="background: #FFFFFF; border-bottom: 1px solid #E8E2D6; position: sticky; top: 0; z-index: 20;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 10px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px;">
+<a href="/" aria-label="Grupo Dulas, inicio" style="display: flex; align-items: center;"><img class="logo" src="/assets/logo.png" alt="Grupo Dulas" style="height: 54px; width: auto; display: block;"></a>
+<nav class="nav" id="menu" aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 16px; font-weight: 600;">
+<a href="/" style="color: #1B2A44; text-decoration: none;">Inicio</a>
+<a href="/#servicios" style="color: #1B2A44; text-decoration: none;">Servicios</a>
+<a href="/proyectos/" style="color: #1B2A44; text-decoration: none;">Proyectos</a>
+<a class="nav-inmo" href="/#inmobiliaria" style="color: #1B2A44; text-decoration: none;">Inmobiliaria</a>
+<a href="/quienes-somos/" style="color: #1B2A44; text-decoration: none;">Quiénes somos</a>
+<a href="/contacto/" style="color: #1B2A44; text-decoration: none;">Contacto</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 14px;">
+<a href="tel:+34622587788" class="hdr-phone" style="color: #1B2A44; text-decoration: none; font-weight: 700; white-space: nowrap;">622 587 788</a>
+<a href="/contacto/" class="btn" style="background: #1B2A44; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 6px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;"><span class="solo-pc">Pedir&nbsp;</span><span class="min">presupuesto</span></a>
+<button type="button" class="menu-b" aria-label="Menú" aria-expanded="false" aria-controls="menu"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h18M4 13h18M4 19h18"/></svg></button>
+</div>
+</div>
 </header>
 
 <section class="page-hero">
@@ -95,41 +96,20 @@
   </div>
 </section>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-col">
-        <h4>Grupo Dulas</h4>
-        <p>Rehabilitación y gestión integral de viviendas en Palma de Mallorca. Venta de inmuebles en toda España a través de Dulas Properties.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Servicios</h4>
-        <a href="/servicios/facility/">Facility / Reformas</a><a href="/servicios/pintura/">Pintura</a><a href="/servicios/fontaneria-electricidad/">Fontanería, Electricidad y Climatización</a><a href="https://www.dulasproperties.com" target="_blank" rel="noopener">Inmobiliaria</a><a href="https://dulasproperties.com/financiacion" target="_blank" rel="noopener">Financiamos tu reforma</a><a href="/servicios/seguridad/">Seguridad</a><a href="/servicios/suministros/">Suministros</a><a href="/servicios/comunidades/">Gestión Integral de Comunidades</a>
-      </div>
-      <div class="footer-col">
-        <h4>Contacto</h4>
-        <a href="tel:+34622587788">&#9742; 622 587 788</a>
-        <a href="mailto:info@grupodulas.com">info@grupodulas.com</a>
-        <a href="/contacto/">Formulario de contacto</a>
-      </div>
-      <div class="footer-col">
-        <h4>Enlaces</h4>
-        <a href="/">Inicio</a>
-        <a href="/quienes-somos/">Quiénes somos</a>
-        <a href="/servicios/">Servicios</a>
-        <a href="https://www.instagram.com/grupo_dulas/" target="_blank" rel="noopener">Instagram &#8599;</a><a href="https://www.linkedin.com/in/grupo-dulas-8b925742b/" target="_blank" rel="noopener">LinkedIn &#8599;</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>&#169; 2026 Grupo Dulas. Todos los derechos reservados.</span>
-      <span><a href="/aviso-legal/">Aviso legal</a> &middot; <a href="/politica-privacidad/">Política de privacidad</a></span>
-    </div>
-  </div>
+<footer style="background: #141F33; color: #C3CBD9; font-size: 15px;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px;">
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="font-family: 'Lora', Georgia, serif; font-size: 22px; color: #FFFFFF; letter-spacing: 2px;">GRUPO DULAS</span><span>Todo lo que tu inmueble necesita en Mallorca, desde 2008.</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="color: #FFFFFF; font-weight: 700;">Contacto</span><a href="tel:+34622587788" style="color: #C3CBD9;">622 587 788</a><a href="mailto:info@grupodulas.com" style="color: #C3CBD9;">info@grupodulas.com</a><a href="https://wa.me/34622587788?text=Hola%2C%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n" style="color: #C3CBD9;">WhatsApp</a><span>Camí de Cala Bona, 19, Son Cladera<br>07009 Palma de Mallorca</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="color: #FFFFFF; font-weight: 700;">Empresa</span><a href="/quienes-somos/" style="color: #C3CBD9;">Quiénes somos</a><a href="/proyectos/" style="color: #C3CBD9;">Proyectos</a><a href="https://www.instagram.com/grupo_dulas/" style="color: #C3CBD9;">Instagram</a><a href="https://www.linkedin.com/in/grupo-dulas-8b925742b" style="color: #C3CBD9;">LinkedIn</a></div>
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="color: #FFFFFF; font-weight: 700;">En Mallorca</span><a href="/pintores-palma-de-mallorca/" style="color: #C3CBD9;">Pintores en Palma</a><a href="/reformas-palma-de-mallorca/" style="color: #C3CBD9;">Reformas en Palma</a><a href="/reforma-banos-cocinas-mallorca/" style="color: #C3CBD9;">Reforma de baños y cocinas</a><a href="https://dulasproperties.com/" style="color: #C3CBD9;">Inmobiliaria del grupo: Dulas Properties</a></div>
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="color: #FFFFFF; font-weight: 700;">Legal</span><a href="/aviso-legal/" style="color: #C3CBD9;">Aviso legal</a><a href="/politica-privacidad/" style="color: #C3CBD9;">Política de privacidad</a></div>
+</div>
 </footer>
 <a href="https://wa.me/34622587788?text=Hola%2C%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
   <svg viewBox="0 0 32 32" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M16.004 3C9.377 3 4 8.373 4 15c0 2.31.646 4.47 1.77 6.31L4 29l7.86-1.74A11.93 11.93 0 0 0 16.004 27C22.63 27 28 21.63 28 15S22.63 3 16.004 3zm0 21.8a9.75 9.75 0 0 1-4.97-1.36l-.356-.21-4.664 1.033 1.017-4.548-.232-.37A9.74 9.74 0 0 1 6.2 15c0-5.413 4.395-9.8 9.804-9.8 5.408 0 9.8 4.387 9.8 9.8 0 5.412-4.392 9.8-9.8 9.8zm5.36-7.34c-.294-.148-1.74-.86-2.01-.958-.27-.098-.467-.148-.663.148-.196.295-.76.958-.932 1.155-.172.196-.343.221-.637.074-.294-.148-1.242-.458-2.366-1.462-.874-.78-1.464-1.744-1.636-2.038-.172-.295-.018-.454.13-.601.133-.133.294-.344.442-.516.147-.172.196-.295.294-.492.098-.196.049-.369-.025-.517-.074-.147-.663-1.6-.909-2.19-.24-.575-.484-.497-.663-.507l-.565-.01c-.196 0-.516.074-.786.369-.27.295-1.032 1.008-1.032 2.46 0 1.45 1.057 2.852 1.204 3.049.147.196 2.08 3.176 5.04 4.454.704.304 1.253.486 1.681.622.706.225 1.348.193 1.856.117.566-.084 1.74-.712 1.985-1.4.245-.688.245-1.278.172-1.4-.073-.123-.269-.196-.564-.344z"/></svg>
 </a>
 <script src="/assets/script.js"></script>
 <script src="/assets/consent.js" defer></script>
+<script src="/assets/menu.js" defer></script>
 </body>
 </html>
