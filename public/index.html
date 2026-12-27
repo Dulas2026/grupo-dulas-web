@@ -74,9 +74,19 @@ h1,h2,h3{font-family:'Lora',Georgia,serif;font-weight:500;color:#1B2A44;margin:0
 .serv a:hover strong{color:#8C6430}
 .mas{margin:0;border-top:1px solid #D8CFBF;padding-top:24px}
 .mas a{font-weight:600}
+.inmo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.inmo>img{display:block;width:100%;height:440px;object-fit:cover;object-position:50% 60%;border-radius:8px}
+.inmo .txt{gap:20px}.inmo .txt p{font-size:19px}
+.navy{background:#1B2A44;color:#fff}.navy:hover{color:#fff}
+.borde{border:1px solid #1B2A44;color:#1B2A44}.borde:hover{color:#1B2A44}
 .menu-b{display:none;width:48px;height:48px;border:0;background:none;padding:0;color:#1B2A44;cursor:pointer;align-items:center;justify-content:center}
 .con{display:flex;flex-wrap:wrap;gap:48px 64px}
 .con ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:12px;color:#DCE1EA;font-size:18px}
+@media (max-width:1000px){
+ .nav{display:none !important}
+ .menu-b{display:flex}.nav.abierto{display:flex !important;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0 !important;background:#fff;border-bottom:1px solid #E8E2D6;padding:8px 20px 16px;font-size:20px !important}
+ .nav.abierto a{padding:11px 0}
+}
 @media (max-width:900px){.serv{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr}.hero-f{order:-1;min-height:420px}.hero-t{padding:32px 24px 40px}.big{grid-template-columns:1fr;gap:20px}}
 @media (max-width:720px){
  .wrap{padding:52px 20px;gap:30px}.wrap h2{font-size:30px}
@@ -85,8 +95,7 @@ h1,h2,h3{font-family:'Lora',Georgia,serif;font-weight:500;color:#1B2A44;margin:0
  .mini{left:16px;bottom:16px;width:104px;padding:5px 5px 0}.mini img{height:112px}.mini figcaption{padding:3px 3px 5px;font-size:15px}
  .big .ad{height:260px}.big h3{font-size:24px}.two{grid-template-columns:1fr;gap:32px}.two .ad{height:210px}
  .serv{grid-template-columns:1fr;gap:18px}.serv a{flex-direction:row;align-items:center;gap:16px}.serv img{flex:none;width:104px;height:104px}
- .menu-b{display:flex}.nav.abierto{display:flex !important;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0 !important;background:#fff;border-bottom:1px solid #E8E2D6;padding:8px 20px 16px;font-size:20px !important}
- .nav.abierto a{padding:11px 0}
+ .inmo{grid-template-columns:1fr;gap:24px}.inmo>img{height:250px}.inmo .b{width:100%}
  header .logo{height:44px !important}.solo-pc{display:none}.min{display:inline-block}.min::first-letter{text-transform:uppercase}.hero .cap{padding-right:64px}
  .con form{padding:22px 18px !important;flex-basis:100% !important}
 }
@@ -133,6 +142,7 @@ h1,h2,h3{font-family:'Lora',Georgia,serif;font-weight:500;color:#1B2A44;margin:0
 <a href="/" style="color: #1B2A44; text-decoration: none;">Inicio</a>
 <a href="/#servicios" style="color: #1B2A44; text-decoration: none;">Servicios</a>
 <a href="/proyectos/" style="color: #1B2A44; text-decoration: none;">Proyectos</a>
+<a href="/#inmobiliaria" style="color: #1B2A44; text-decoration: none;">Inmobiliaria</a>
 <a href="/quienes-somos/" style="color: #1B2A44; text-decoration: none;">Quiénes somos</a>
 <a href="/contacto/" style="color: #1B2A44; text-decoration: none;">Contacto</a>
 </nav>
@@ -187,7 +197,21 @@ h1,h2,h3{font-family:'Lora',Georgia,serif;font-weight:500;color:#1B2A44;margin:0
 <a href="/servicios/fontaneria-electricidad/"><img src="/assets/facility/cuadro-electrico-despues.jpg" alt="" loading="lazy" style="object-position:50% 78%"><span><strong>Instalaciones</strong>Electricidad, fontanería y climatización.</span></a>
 <a href="/servicios/seguridad/"><img src="/assets/seguridad/puerta-acorazada-portada.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span><strong>Seguridad</strong>Puertas blindadas y cerramientos.</span></a>
 </div>
-<p class="mas">También te ayudamos con <a href="/servicios/suministros/">suministros de luz y gas</a>, <a href="/servicios/comunidades/">gestión de comunidades</a>, <a href="https://dulasproperties.com/financiacion" target="_blank" rel="noopener">financiación de tu reforma</a> y <a href="https://dulasproperties.com" target="_blank" rel="noopener">compra y venta de inmuebles</a>.</p>
+<p class="mas">También te ayudamos con <a href="/servicios/suministros/">suministros de luz y gas</a>, <a href="/servicios/comunidades/">gestión de comunidades</a> y <a href="https://dulasproperties.com/financiacion" target="_blank" rel="noopener">financiación de tu reforma</a>.</p>
+</div>
+</section>
+
+<section id="inmobiliaria">
+<div class="wrap">
+<div class="inmo">
+<img src="/assets/inmobiliaria/inmobiliaria-villa-vertical.jpg" alt="Casa de piedra con terraza y piscina" loading="lazy">
+<div class="txt">
+<h2>¿Quieres comprar o vender casa?</h2>
+<p>Dulas Properties es la inmobiliaria de Grupo Dulas. Si vendes, valoramos tu vivienda gratis y podemos reformarla antes de ponerla a la venta. Si compras, te ayudamos también con la financiación.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="b navy" href="https://dulasproperties.com/activos-baleares" target="_blank" rel="noopener">Ver inmuebles</a><a class="b borde" href="https://dulasproperties.com/vender" target="_blank" rel="noopener">Vender mi casa</a></div>
+<a href="https://dulasproperties.com/" target="_blank" rel="noopener" style="font-weight:700;padding:10px 0">Ir a dulasproperties.com</a>
+</div>
+</div>
 </div>
 </section>
 
